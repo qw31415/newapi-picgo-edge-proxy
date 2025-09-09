@@ -1,0 +1,20 @@
+{
+  "name": "newapi-picgo-downstream",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "dev:deno": "deno run -A src/edge-proxy.ts",
+    "dev:cf": "wrangler dev",
+    "start:render": "tsx deploy/server.js",
+    "start": "tsx deploy/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "tsx": "^4.15.7"
+  }
+}
+
