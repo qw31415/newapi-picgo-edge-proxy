@@ -1,0 +1,4 @@
+name = "newapi-picgo-edge-proxy"
+main = "src/edge-proxy.ts"
+compatibility_date = "2024-01-01"
+
